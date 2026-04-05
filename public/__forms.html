@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <!-- Static form skeletons for Netlify build-time detection. Never shown to users. -->
+
+    <form name="prayer-request" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="hidden" name="bot-field" />
+      <textarea name="prayer"></textarea>
+    </form>
+
+    <form name="testimony" netlify hidden>
+      <input type="text" name="name" />
+      <textarea name="testimony"></textarea>
+    </form>
+
+    <form name="newsletter" netlify hidden>
+      <input type="email" name="email" />
+    </form>
+  </body>
+</html>
